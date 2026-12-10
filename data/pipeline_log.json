@@ -99,5 +99,10 @@
   "at": "2026-12-09T13:29:15+00:00",
   "status": "kept-last-good",
   "reason": "pipeline error: RuntimeError: https://cdscoonline.gov.in/CDSCO/reportingYears?tab=nsq: <urlopen error timed out>"
+ },
+ {
+  "at": "2026-12-10T15:56:42+00:00",
+  "status": "kept-last-good",
+  "reason": "pipeline error: RuntimeError: https://cdscoonline.gov.in/CDSCO/reportingYears?tab=nsq: <urlopen error timed out>"
  }
 ]
