@@ -1,19 +1,19 @@
 {
  "dataset": {
-  "records": 4488,
-  "latestMonth": "2026-10"
+  "records": 4800,
+  "latestMonth": "2026-11"
  },
  "fullPopulation": {
-  "total": 4488,
-  "exactBatchTestable": 4477,
-  "exactRed": 4477,
+  "total": 4800,
+  "exactBatchTestable": 4787,
+  "exactRed": 4787,
   "exactNotRed": 0,
   "exactNotRedList": [],
   "unspecifiedBatch": {
-   "total": 11,
+   "total": 13,
    "redMustBeZero": 0,
    "byLevel": {
-    "AMBER": 10,
+    "AMBER": 12,
     "GREY": 1
    },
    "redList": []

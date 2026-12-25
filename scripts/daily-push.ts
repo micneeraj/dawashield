@@ -9,6 +9,7 @@ import { readFileSync } from "node:fs";
 import { initializeApp, cert } from "firebase-admin/app";
 import { getFirestore, FieldValue } from "firebase-admin/firestore";
 import { getMessaging } from "firebase-admin/messaging";
+import { matchMedicine } from "../src/lib/match";
 import { planForMed, pushText, type RemoteMed, type SentState } from "../src/lib/pushplan";
 import type { AlertRecord } from "../src/lib/types";
 
@@ -27,7 +28,7 @@ const fcm = getMessaging();
 const records: AlertRecord[] = JSON.parse(readFileSync("public/data/nsq.json", "utf8"));
 const today = new Date();
 
-let sentCount = 0, failed = 0, removed = 0;
+let sentCount = 0, failed = 0, removed = 0, saved = 0, red = 0, amber = 0;
 
 async function send(token: string, msg: { title: string; body: string }, kind: string, tag: string): Promise<boolean> {
   if (DRY) { console.log("DRY push", kind, msg.title); return true; }
@@ -64,6 +65,12 @@ for (const dev of devices.docs) {
   let alive = true;
   for (const med of meds.docs) {
     const m = med.data() as RemoteMed;
+    saved++;
+    if (m.batch) {
+      const now = matchMedicine({ batch: m.batch, manufacturer: m.company || undefined }, records);
+      if (now.level === "RED") red++;
+      if (now.level === "AMBER") amber++;
+    }
     const sentRef = store.collection("sent").doc(`${dev.id}_${med.id}`); // server-only collection (rules deny clients)
     const sent = ((await sentRef.get()).data() ?? {}) as SentState;
     const plan = planForMed(m, records, sent, today);
@@ -87,4 +94,5 @@ for (const dev of devices.docs) {
     removed++;
   }
 }
+console.log(`daily-push: saved medicines re-checked ${saved}, now RED ${red}, now AMBER ${amber}`);
 console.log(`daily-push: sent ${sentCount}, failed ${failed}, removed stale devices ${removed}`);

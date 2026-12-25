@@ -2,6 +2,219 @@
 
 Records added to `public/data/nsq.json` by the daily pipeline (newest first).
 
+## 2026-12-25
+
+- Added: 312 records · Removed/merged: 0 · Latest alert month: 2026-11
+- 2026-11: 306 new
+  - NSQ · 0.9% Sodium Chloride Injection I.P · batch 605102 · Ives Drugs (India) Pvt Ltd · id f29efb837398
+  - NSQ · ABSORBENT COTTON WOOL I.P · batch C-154 · Vinayak Manutrade (P) Ltd. · id de713e4adad0
+  - NSQ · ABSORBENT COTTON WOOL I.P. · batch 2521 · Mateshwari Enterprises · id 196579550b0f
+  - NSQ · AUTO FLOW BABY POWDER · batch 01 · MEENA COSMETIC PRODUCTS PVT. LTD. · id b523e9b650d7
+  - NSQ · Absorbent Cotton Wool IP · batch 2518 · Mateshwari Enterprises · id acb7245c45ec
+  - NSQ · Absorbent cotton wool (I.P) · batch SC-01 · Surgipro Solution LLP · id fadcb1a83b7c
+  - NSQ · Aceclofenac & Paraceatamol Tablets · batch GTDL5149 · Francies Remedies (I) Pvt. Ltd. · id 6849a6bc2281
+  - NSQ · Aceclofenac & Paraceatamol Tablets · batch T-2602007 · Oscar Remedies Pvt. Ltd. · id e5e14f91d5f4
+  - NSQ · Aceclofenac & Paraceatamol Tablets · batch T26D773A · Bajaj Formulation · id 45e958b12d56
+  - NSQ · Aceclofenac & Paraceatamol Tablets · batch ACATT-011 · Laborate Pharmaceutical India Pvt. Ltd. · id 4e5342ca2950
+  - NSQ · Aceclofenac & Paraceatamol Tablets · batch ACFDT5005 · Laborate Pharmaceuticals India Ltd. · id 668f3df137c4
+  - NSQ · Aceclofenac & Paracetamol Tablets · batch T60263A · Samson Laboratories Pvt.Ltd. · id 5315cfee8a8d
+  - NSQ · Aceclofenac Sustained release Tablets 200mg · batch MPT251326 · Micro Organics Pharmaceuticals(India) Pvt. Ltd. · id e6bdd36cfb45
+  - NSQ · Aceclofenac Tablets IP 100mg · batch ACO-550 · Healer?s Lab · id e18294e16fc0
+  - NSQ · Aceclofenac Tablets IP 100mg · batch M26800004 · Dr. Miltons Laboratories Pvt. Ltd. · id 0a90b2c27914
+  - NSQ · Aceclofenac and Paracetamol Tablets IP · batch TAAG6011A · Impact Healthcare Formulations Pvt. Ltd. · id 1ddf77e7c4f3
+  - NSQ · Aceclofenac, Paraceatamol and Serratiopeptidase Tablets · batch G7426002 · Innova Cap Tab Ltd. · id bd54fc1e0d28
+  - NSQ · Aceclofenac, Paracetamol & Chlorzoxazone Tablets · batch GT501908A · Gnosis Pharmaceuticals Pvt. Ltd. · id de09877c43b2
+  - NSQ · Aceclofenac, Paracetamol & Serratiopeptidase Tablets · batch PGT2603115 · Asterisk Healthcare V.P.O Bathri · id 350a3bcb08dc
+  - NSQ · Aceclofenac, Paracetamol, Cetirizine, PhenylephrineHydrochloride & Caf · batch AD009838 · Admed Pharma Pvt. Ltd. · id fd00bffd0608
+  - NSQ · Aceclofenac, Serratiopeptidase and Paracetamol Tablets · batch FND0825040AK · Ipca Laboratories Ltd. · id 9c098ec0cf8b
+  - NSQ · Ademetionine Tablets 400 mg · batch CQW10ABB · Akums Drugs & Pharmaceuticals Ltd. · id bcbff5f36c67
+  - NSQ · Albendazole Tablets IP 400 mg · batch GTDI6069 · Francis Remedies (India) Pvt. Ltd. · id 03d2b228f1c7
+  - NSQ · Albendazole Tablets IP 400 mg · batch GTDI6068 · Francis Remedies (India) Pvt. Ltd. · id ebd647922c7d
+  - NSQ · Albendazole Tablets IP 400 mg · batch GTDI6063 · Francis Remedies (India) Pvt. Ltd. · id 4a521892d11b
+  - NSQ · Albendazole Tablets IP 400 mg · batch GTDI6066 · Francis Remedies (India) Pvt. Ltd. · id cd464b666c7f
+  - NSQ · Albendazole Tablets IP 400 mg · batch GTDI6065 · Francis Remedies (India) Pvt. Ltd. · id 04f6916d0ddd
+  - NSQ · Albendazole Tablets IP 400 mg · batch GTDI6067 · Francis Remedies (India) Pvt. Ltd. · id 08a8dffbb71e
+  - NSQ · Albendazole chewable tablets · batch WMT26008 · MAXHEAL Pharmaceutical (India) Ltd. · id 713eccc5d913
+  - NSQ · Albendazole tablet IP 400mg · batch GTDI6064 · Francis Remedies (India) Pvt. Ltd. · id 8d78ab58739d
+  - NSQ · Albendazole tablets i.p. 400mg chewable tablets · batch ABT4503 · Modern Laboratories · id 744c3899fde5
+  - NSQ · Alprazolam Tablets IP 0.5mg · batch T-260240 · Merril Pharma Pvt. Ltd. · id e6309e94926c
+  - NSQ · Aluminium Hydroxide and Magnesium Trisilicate Tablets NFI 1979 · batch TB-122 · Carewell Steuart Pharma Pvt. Ltd. · id f8d71a207a25
+  - NSQ · Ambroxol HCL, Guaiphenesin, Dextromethorphan HBr, Chlorpheniramine Mal · batch MOL-243 · Mefro Oganic Ltd. · id 45558e7cee94
+  - NSQ · Ambroxol Hydrochloride, Levosalbutamol Sulphate & Guaiphenesin Syrup · batch L251034 · SGS Formulation PVT. LTD · id 623a0bc68c23
+  - NSQ · Ambroxol Hydrochloride, Levosalbutamol Sulphate and Guaiphenesin Syrup · batch L251205 · SGS Formulation PVT. LTD · id 7cf9dc633437
+  - NSQ · Ambroxol Hydrochloride, Terbutaline Sulphate, Guaiphenesin & Menthol S · batch LXL/25/027 · Lex-Mark Pharmaceuticals Pvt. Ltd · id 16a6ff608f3a
+  - NSQ · Amikacin Sulphate Injection I.P · batch AM226002 · Dueful Healthcare Pvt.Ltd · id a4fc64fef4b9
+  - NSQ · Amlodipine & Atenolol Tablets I.P. · batch 18261454A · Macleods Pharmaceuticals Ltd. · id 26f2dd0bd3f4
+  - NSQ · Amlodipine Besylate and Atenolol Tablets IP · batch TB250273 · Orchid Medlife Pvt. Ltd. · id 58a5efe1ec3a
+  - NSQ · Amlodipine Tablets IP · batch T2506178 · Rhydburg Pharmaceuticals Ltd. · id c092d79e99ea
+  - NSQ · Amlodipine Tablets IP · batch T2512446 · Rhydburg Pharmaceuticals Ltd. · id bac72e775310
+  - NSQ · Amlodipine Tablets IP 2.5 mg · batch 02201 · Healthy Life Pharma Pvt. Ltd. · id d82d8c5fa2c3
+  - NSQ · Amoxicillin Capsules IP · batch DC26006 · Fantasy Drugs Pvt. Ltd. · id 1208c688fb92
+  - NSQ · Amoxicillin and Potassium Clavulanate Tablets IP · batch 25443366 · Alkem Health Science. A · id 5e2d2b128310
+  - NSQ · Amoxycillin & Potassium Clavulanate Injection IP · batch AMO-174 · MARC Laboratories Ltd. · id 131d02f55c0b
+  - NSQ · Amoxycillin & Potassium Clavulanate Injection IP · batch SDIP177 · Sunvet Healthcare · id ca36f1a3f8fa
+  - NSQ · Amoxycillin & Potassium Clavulanate Tablet IP · batch PDATL001 · Laborate Pharmaceuticals India Ltd. · id bc3c32b07d3f
+  - NSQ · Amoxycillin & Potassium Clavulanate Tablets · batch CT/25/265 · Ciphem Pharma · id ffd31bcdb19f
+  - NSQ · Amoxycillin & Potassium Clavulanate Tablets · batch MYRTAB-1339 · Mayer Lab Chambaghat · id eb6aff6ece46
+  - NSQ · Amoxycillin & Potassium Clavulanate Tablets IP · batch CVTD-98 · Nestor Pharmaceuticals Ltd. · id dc2e46ec4b58
+  - NSQ · Amoxycillin & Potassium Clavulanate Tablets IP (500 mg+125 mg) · batch SH251085 · Sotac Healthcare Pvt. Ltd. · id 052581c6a298
+  - NSQ · Amoxycillin & Potassium Clavulanate Tablets IP (500mg +125mg) · batch TPF0031A · SOTAC HEALTHCARE PVT LTD. · id b83b0ba69d25
+  - NSQ · Amoxycillin & Potassium Clavulanate Tablets IP 625 mg · batch BT605253A · Nikvin Healthcare (I) Pvt. Ltd. · id 392c77daa05f
+  - NSQ · Amoxycillin And Potassium Clavulanate Tablets IP 625 mg · batch BT606201A · Nikvin Healthcare (I) Pvt. Ltd. · id 20e19d1bc910
+  - NSQ · Amoxycillin and Potassium Clavulanate Tablets I.P · batch MRL0857 · Akums Drugs & Pharmaceuticals Ltd. · id c0030c54ac97
+  - NSQ · Amoxycillin and Potassium Clavulanate Tablets IP · batch B25L012A · Bajaj Formulations · id 9a60aef50b46
+  - NSQ · Amoxycillin and Potassium ClavulanateTablets I.P · batch B 0426009 D · Bionlal Healthcare Pvt. Ltd. · id 2a3ee463d859
+  - NSQ · Amoxycillin and Potassium ClavulanateTablets I.P · batch 25442245 · Alkem Health Science. · id fc1b3b3c8ea3
+  - NSQ · Amoxycillin and Potassium ClavulanateTablets I.P · batch TB25-0123B · Athens Life Sciences. · id 12c9557417b3
+  - NSQ · Aspirin & Clopidogrel tablets IP · batch DEMT-250509 · Dr Edwin Medilabs Pvt. Ltd. · id b5930dcfbb30
+  - NSQ · Aspirin Gastro-resistant and Atorvastatin Capsules IP (75 mg/10 mg) · batch AAC5074 · Vivimed Labs Ltd. · id b471dc58987a
+  - NSQ · Atenolol Tablets IP 50mg · batch ATN260401 · CIPCO Ltd. · id 259a8cbbc825
+  - NSQ · Atorvastain Tablets IP · batch T250802 · Iosis Remedies Pvt. Ltd. · id 7af9eab3b9c4
+  - NSQ · Atorvastatin & Aspirin (Gastro Resistant) Capsules · batch 26CK043 · Kantil Pharmaceuticals Pvt. Ltd. · id 1bf6c2ab7a6e
+  - NSQ · Atorvastatin Tablets IP · batch 18260547A · Macleods Pharmaceuticals Ltd. · id 62b448e185c4
+  - NSQ · Atorvastatin, Clopidogrel and Aspirin Capsules · batch FGH6110 · Fusion Health Care Pvt. Ltd. · id 90d95085b02e
+  - NSQ · Aztreonam for Injection USP 2000mg · batch WNIJ26003A · Welcure Remedies. · id 3f23fac0ad95
+  - NSQ · Betamethasone Sodium Phosphate Tablets IP · batch DET-2025206 · Deus Laboratories Pvt. Ltd. · id 1ef08594e817
+  - NSQ · Betamethasone Valerate Ointment IP · batch RLD34 · Curetech Skincare · id df862d51a386
+  - NSQ · Bisacodyl Gasrto-Resistant Tablet IP · batch T50969A · Samson Laboratories Pvt. Ltd. · id 1bb6df41897d
+  - NSQ · Bromhexine Hydrochloride Syrup · batch XL07G25 · Xcell Labs. · id 8dbe21652b0a
+  - NSQ · CEFPODOXIME PROXETIL TABLETS IP · batch BPE241309 · Aristo Pharmaceuticals Pvt. Ltd. · id 9733207d2004
+  - NSQ · CEFPODOXIME PROXETIL TABLETS IP · batch BPA 250167 · Aristo Pharmaceuticals Pvt Ltd. · id d60a1c313775
+  - NSQ · CLAYco. RICE & SAKE SLEEP MASK · batch CNSMG135 · Nikole Kozmctics Pvt. Ltd. · id 2a395af04f4a
+  - NSQ · CLOBAZAM TABLETS IP 10 MG · batch 119C242 · Vega Biotec Pvt. Ltd. · id 4564ca3a643b
+  - NSQ · Calcitriol, Calcium Citrate, Zinc Sulphate & Magnesium Oxide Softgelat · batch DBS-2591B · Broad Injectables · id ccf34acdd5ea
+  - NSQ · Calcium Carbonate, Vitamin D3,Mecobalamin, L-Methylfolate Calcium & Py · batch GT32053B · J.M.Laboratories. (An ISO · id 9065cc347737
+  - NSQ · Calcium Citrate, Magnesium, Zinc & Vitamin D3 Tablets · batch SPT-10537A · Shivani Pharmaceuticals · id fab43d28ec48
+  - NSQ · Calcium with Vitamin D3 Suspension · batch E26103 · Healcure Life Sciences · id 87827fcb21ce
+  - NSQ · Calcium, Vitamin D3, Methylcobalamin, L-Methylfolate Calcium & Pyridox · batch CHTG5138 · Park Pharmaceuticals. · id a04869a58cad
+  - NSQ · Cefixime & Ofloxacin Tablets · batch ABT-126 · Astel Pharmaceuticals · id f556e236bae4
+  - NSQ · Cefixime Dispersible Tablets IP · batch CT26002A · Indian Healtheare. · id 0e21cd1bbf64
+  - NSQ · Cefixime and Ofloxacin Dispersible Tablets · batch 25461779 · Alkem Health Science. · id bd7eca3b4f5f
+  - NSQ · Cefixime and Ofloxacin Tablets · batch GT2583 · Globin Pharmaceuticals Pvt. Ltd. · id 7267f6e1d804
+  - NSQ · Cefotaxime Sodium Injection IP · batch PD102502 · Primus Pharmaceuticals · id a036b49aff9f
+  - NSQ · Cefpodoxime & Ofloxacin Tablets · batch GBT-130725 · Gromore Laboratories. · id 6396cef05f1d
+  - NSQ · Cefpodoxime Proxetil Dispersible Tablets · batch T250614E · Polestar Power Industries. · id 6d641e86143f
+  - NSQ · Cefpodoxime Proxetil Tablets IP · batch GLRT-G1335 · Greenpark Bio-Sciences Pvt.Ltd. · id f22358d3642b
+  - NSQ · Cefpodoxime Tablets IP · batch ACF-6071 · Spinka Pharma D.No.6-18/4 · id 53c46e2e0438
+  - NSQ · Ceftazidime 2 gm/Avibactam 0.5 gm powder for concentrate for solution  · batch 25K03108 · ACS DOBFAR · id 18b2d7cd7b45
+  - NSQ · Ceftazidime 2mg/ Avibactam 0.5mg Powder for Concentrate for solution f · batch 25K02759 · ACS Dobfar S.p.A Italy · id 640facd004ff
+  - NSQ · Ceftazidime 2mg/ Avibactam 0.5mg Powder for Concentrate for solution f · batch CCDAX0126 · BDR Pharmaceiticals International Pvt. Ltd. · id 2f876db07dae
+  - NSQ · Ceftriaxone Injection IP · batch CI26103 · Indian Healthcare · id df7a90fa60b9
+  - NSQ · Cefuroxime Axetil for oral suspension USP 24gm/30ml · batch CD260082 · Theon Pharmaceuticals Ltd. · id 44d76184945e
+  - NSQ · Cetirizine HCl Tablets IP · batch ZT-260428 · Zencell Healthcare Pvt. Ltd. · id 4aa5114d3645
+  - NSQ · Cetirizine Hydrochloride, Dextromethorphan Hydrobromide & Phenylephrin · batch L50628A · Samson Laboratories Pvt. Ltd. · id 5216000435e2
+  - NSQ · Cetirizne Hydrochloride Tablets IP 10mg · batch LPT-2425335 · Lannet Pharmaceuticals Pvt. Ltd. · id 234d159530a0
+  - NSQ · Cilnidipine Tablets IP · batch 18254913A · Macleods Pharmaceuticals Ltd. · id 25a01c1756ae
+  - NSQ · Cilnidipine Tablets IP · batch 18254774A · Macleods Pharmaceuticals Ltd. · id daf909030c0f
+  - NSQ · Ciprofloxacin Tablets IP 250 mg · batch CPT1308 · Unicure India Ltd. · id f16dac66feb1
+  - NSQ · Clinidipine Tablets IP 10mg · batch MT261860 · Mascot Health Series Pvt. Ltd. · id 6806d59a8cc4
+  - NSQ · Clopidogrel & Aspirin Tablets · batch T-2503049 · Oscar Remedies Pvt. Ltd. · id 50ab9f49abe3
+  - NSQ · Clotrimazole Cream IP 2%w/w · batch E75J05 · Bioconic Remedies · id 9e69c41f3275
+  - NSQ · Codeine Phosphate & Triprolidine Hydrochloride Syrup · batch ONTS2100 · Wings Biotech LLP · id e139216e53c0
+  - NSQ · Codeine Phosphate & Triprolidine Hydrochloride Syrup · batch ONTS-Bruised · Wings Biotech LLP · id e3bbd90969a7
+  - NSQ · Compound Sodium Lactate Injection IP · batch EE26A008 · Hindustan Polyfab · id 5fe7c38c625a
+  - NSQ · Compound Sodium Lactate Injection IP · batch (N)252286 · Klokter Lifesciences Pvt. Ltd · id 8176d25b8dbe
+  - NSQ · Compound Sodium Lactate Injection IP (RL, 500ml) · batch EE26A005 · Hindustan Polyfab · id 7818338f18ca
+  - NSQ · Compound Sodium Lactate Injection IP 500 ml (Ringer Lactate Solution f · batch CGF250544 · Haseeb Pharmaceuticals Pvt. Ltd. · id b70bf1ece91c
+  - NSQ · Compound Sodium Lactate Injection IP 500 ml (Ringer Lactate Solution f · batch CGF250549 · Haseeb Pharmaceuticals Pvt. Ltd. · id bddedf255142
+  - NSQ · DEXTROSE INJECTION IP (25%W/V) 100ml · batch FDC25016 · Biosynergy Lifecare (P) Ltd. · id 2f16f1e9cc45
+  - NSQ · Deflazacort 6 mg. Tablets · batch 13240334A · Macleods Pharmaceuticals Ltd. · id fa673ff5c94a
+  - NSQ · Dexamethasone Injection IP · batch ALK25022SR · SGS Pharmaceuticals Pvt. Ltd. · id 265b3449e8a6
+  - NSQ · Dextromethorphan Hydrobromide, Chlorpheniramine Maleate And Phenylephr · batch L250444A · Iosis Remedies Pvt. · id f5412760ab97
+  - NSQ · Dextrose Injection IP (10% w/v) ( D10 500ml) · batch 26B006 · D.J. Laboratories Pvt. Ltd. · id 968db00ce70a
+  - NSQ · Diclofenac Diethylamine, Methyl Salicylate, Linseed Oil & Menthol Gel · batch 2512257 · Saar Biotech Pvt. · id 348e96347935
+  - NSQ · Diclofenac Diethylamine, linseed Oil, methyl salicylate, Menthol & Cap · batch PH/1082 · Vimson Derma · id 272062709555
+  - NSQ · Diclofenac Potassium, Paracetamol & Trypsin-Chymotrypsin Tablets · batch SD-3977D · Sano-Cito Therapeutics Inc. · id 7066c207a207
+  - NSQ · Diclofenac Sodium Injection I.P. · batch BA2603-87 · Bajaj Pharmaceuticals. · id 30c49147cfaf
+  - NSQ · Diclofenac Sodium Injection I.P. · batch AMP-2506 · JBJM Parenterals Pvt. Ltd. · id 44160d256b61
+  - NSQ · Diclofenac Sodium and Paracetamol Tablets IP · batch GST60011 · HSN International · id 6b62a6e64782
+  - NSQ · Dicyclomine Hydrochloride & Paracetamol Tablets · batch PDPTL001 · Laborate Pharmaceutical India Pvt. Ltd. · id 078dec5c4e65
+  - NSQ · Diphenhydramine Hcl ,Ammonium Chloride Sodium Citrate Menthol Syrup · batch MDL-C119 · Marvellon Pharmaceuticals Pvt. Ltd. · id 820ee3952a6e
+  - NSQ · Diphenhydramine Hcl Capsules IP · batch 71125 · Uniplus Biotech Pvt. Ltd. · id 5ad829639ef7
+  - NSQ · Dove Damage Therapy Daily Shine Shampoo · batch B06 · HUL · id 7892577f47d6
+  - NSQ · Doxepin Dispersible Tablets · batch T252186 · IKON Pharmachem Pvt. Ltd. · id a0347e1794d0
+  - NSQ · Doxycycline Oral Suspension · batch QD0102 · Quest Laboratories Ltd. · id cc19a1017f3a
+  - NSQ · Easy Calamine Skin Balance Daily Nourishing Lotion · batch TCCL-0485 · Twinle Cosmetics · id fb00e4e3fba6
+  - NSQ · Escitalopram Oxalate Tablets IP 10 mg · batch TA24992 · Saintlife Pharmaceuticals Ltd. · id 5e45f5d5fa4a
+  - NSQ · Ferric Carboxymaltose Injection 50 mg/ml · batch RC25003 · Maan Pharmaceuticals Ltd. · id dfc78c03d6af
+  - NSQ · Fexofenadine Hydrochloride Tablets IP · batch SGT-251659 · Spectrum Formulation Pvt. Ltd · id 1f6dce343db0
+  - NSQ · Flavoxate Hydrochloride Tablets IP 200mg · batch T2604013 · TIDAL LABORATORIES PVT. LTD. · id 85c17a965e34
+  - NSQ · Fluconazole Tablets IP 150 mg · batch GFL23 · Super Formulation Pvt. Ltd. · id 21d7acb9b571
+  - NSQ · Folic Acid Tablets IP 0.4 mg · batch FO1TE007 · Unicure India Ltd. · id 93598c91f49d
+  - NSQ · Folic Acid Tablets IP 0.4 mg · batch FO1TE057 · Unicure India Ltd. · id 9bac2c9c219b
+  - NSQ · Folic Acid Tablets IP 0.4 mg · batch FO1TE043 · Unicure India Ltd. · id 5cd7208ffaed
+  - NSQ · Folic Acid Tablets IP 0.4 mg · batch FO1TE052 · Unicure India Ltd. · id 0e2403ed5356
+  - NSQ · Folic Acid Tablets IP 0.4 mg · batch FO1TE062 · Unicure India Ltd. · id 64b1d8be1ff6
+  - NSQ · Folic Acid Tablets IP 0.4 mg · batch FO1TE049 · Unicure India Ltd. · id db526408a6e2
+  - NSQ · Folic Acid Tablets IP 5 mg · batch T60098 · Zenith Drugs Ltd. · id 686efa35bbea
+  - NSQ · Gabapentin Tablets IP 600 mg · batch 972-06 · HAB Pharmaceuticals & Research Ltd. · id c7704f7407c4
+  - NSQ · Glimepiride Tablets IP · batch 5NG007 · Sanofi India Ltd. · id 9e8b32d5cf38
+  - NSQ · Glimepiride Tablets IP 1mg · batch CHPLT1028 · CUREZA HEALTHCARE PVT. LTD. · id d85ece178723
+  - NSQ · Glimepiride Tablets IP 1mg · batch SPD250373 · Aristo Pharmaceuticals Pvt. Ltd. · id ab2b113a33f8
+  - NSQ · Goree Beauty Cream With Lycopene · batch GB156 · Goree Cosmetics (Pvt.) Ltd. · id 2d05b1e54e03
+  - NSQ · Goree WHITENING SOAP WITH LYCOPENE · batch Not Mentioned · Goree Cosmetics (Pvt) Ltd. · id 52fa4c28c829
+  - NSQ · Guaiphenesin, Ambroxol Hydrocholride, Menthol and Terbutaline Sulphate · batch L251230 · SGS Formulation PVT. LTD · id 93759a70014b
+  - NSQ · Heparin Injection I.P. · batch S25043 · Stanex Drugs & Chemicals Pvt. Ltd. · id 6e6d85f9a0d0
+  - NSQ · Heparin Sodium Benzyl Nicotinate Ointment · batch EC327 · Curetech Skincare · id 94e3a07a9664
+  - NSQ · Ibuprofen Tablets IP 200 mg · batch INR25036 · Danish Healthcare (P) Ltd. · id 1a995a166119
+  - NSQ · Imipramine Tablets IP 75mg · batch MI100 · Mahendra Labs Pvt. Ltd. · id 027157b8bebb
+  - NSQ · Iron Sucrose Injection USP · batch MFS-130 · Marc Laboratories Ltd. · id c8a56c2c81ed
+  - NSQ · Iron and Folic Acid Tablets IP · batch TFT24049AL · Hindustan Laboratories Ltd. · id 2736084dd960
+  - NSQ · Iron, Folic Acid, Vitamin B12 & B6 Minerals Syrup · batch ADL250907 · Aadit Formulation PVT. LTD · id 8d9e3a2055e2
+  - NSQ · Itraconazole Capsule 100mg · batch C-2512327 · Oscar Remedies Pvt. Ltd. · id 6a6df1fcc619
+  - NSQ · Itraconazole Capsules IP 200 mg · batch WIK25004 · Windlas Biotech Ltd. · id a56445f7762e
+  - NSQ · Ketoconazole IP 1.0% w/w & ZPTO (Zinc Pyrithione) IH 1.0% w/w · batch OZ2503 · Anuspa Heritage Products Pvt. Ltd. · id 0ffe2c9f5aed
+  - NSQ · LEVOCETRIZINE DIHYDROCHLORIDE TABLETS · batch LVA502K · Leeford Healthcare Ltd. · id 0e667bb531e7
+  - NSQ · Lactulose solution USP · batch XL162 · Trio Lifescience Pvt Ltd. · id 99438ae11f43
+  - NSQ · Letrozole Tablets IP 2.5mg · batch T26E247A · Bajaj Formulations · id 006dfa5cf09c
+  - NSQ · Levetiracetam Tablets IP 500 mg · batch ABT6731 · Arham Bioceuticals Pvt. Ltd. · id 0a301a5c24ac
+  - NSQ · Levocetirizine Dihydrochloride Tablets IP · batch LLT26003RH · Ravian Life Science Pvt. Ltd. · id 81030ba4f871
+  - NSQ · Levocetirizine Tablets IP 5mg · batch 0726D035 · FDC Ltd. · id 4fdf04e9058f
+  - NSQ · Levosalbutamol Sulphate, Ambroxol HCL & Guaiphenesin Syrup · batch LSC-251000 · Prochem Pharmaceutials Pvt. · id 6298bb913e8a
+  - NSQ · Levosalbutamol, Ambroxol Hcl & Guaiphenesin Syrup · batch L-25117 · H.L. Healthcare Pvt. Ltd · id 131bfcaee1db
+  - NSQ · Loperamide Hydrochloride Capsules IP · batch CED-05 · SGS Pharmaceuticals (P) Ltd. · id 9e8c0041208a
+  - NSQ · Loperamide Hydrochloride Tablets IP 2 mg · batch LOP-26009 · Okvik Pharma Pvt. Ltd. · id be09734d8d39
+  - NSQ · Loperamide Hydrochloride Tablets IP 2 mg · batch LGK-25001 · Okvik Pharma Pvt. Ltd. · id 4a807b630914
+  - NSQ · Loperamide Hydrochloride Tablets IP 2 mg · batch 34L26013 · RPG Life Sciences Ltd. · id 65a0688f09ad
+  - NSQ · Loperamide Hydrochloride Tablets IP 2mg · batch LOP-26006 · Okvik Pharma Pvt. Ltd. · id cb155c0c794a
+  - NSQ · Lorazepam Tablets IP 2 mg · batch DT50243 · Elikem Healthcare Pvt. Ltd. · id bacbce79e265
+  - NSQ · Lorazepam Tablets IP 2mg · batch ARTN-491 · Avenue Remedies (India) Pvt. Ltd. · id 8dcf10f21f0a
+  - NSQ · Mahakalyanakam Ghrutham · batch 01-26 · Dynamic Remedies Pvt.Ltd. · id af05ba1bb3fe
+  - NSQ · Mefenamic Acid and Paracetamol Suspension IP · batch UFL250205L · Ultra Drugs Formulation Pvt. Ltd. · id 37387a5d46dc
+  - NSQ · Mefenamic acid & Dicyclomine Hydrochloride Tablets IP · batch SBT-3483 · SUPERCURE BIOTECH PVT. LTD. · id 277ca0f17910
+  - NSQ · Meloxicam & Paracetamol Injection (Vet) · batch EIV-139/08 · Indo Gulf Pharmaceuticals · id e3529832bfb5
+  - NSQ · Mephentermine Sulphate Injection IP · batch TMR10089 · Green Pharma · id 0375b619851f
+  - NSQ · Metformin Hcl I.P and Glimeperide I.P Tablets · batch GTH 0147 A · Sun Pharma Laboratories Ltd. · id 1db660f9b4fc
+  - NSQ · Metformin Hcl I.P and Glimeperide I.P Tablets · batch GTH 1036 A · Sun Pharma Laboratories Ltd. · id 9ab820746187
+  - NSQ · Metformin Hydrochloride Prolonged Release and Glimepiride Tablets IP · batch 2510209 · Biodeal Pharmaceuticals Ltd. · id 81e0a1f656be
+  - NSQ · Methylcobalamin, Alpha Lipoic acid, Folic acid, Pyridoxine Hydrochlori · batch DET-2025156 · Deus Laboratories Pvt. Ltd. · id 345cb2c22e1c
+  - NSQ · Methylcobalamin, L-Methyl folate Calcium and Pyridoxal-5-Phosphate Tab · batch ATT32ACB · Akums Drugs and Pharmaceuticals Ltd. · id dc154dd7ffbd
+  - NSQ · Methylcobalamine, Folic Acid, Alpha Lipoic Acid, Pyridoxine and Vitami · batch SOT-9718B · SYMBIOSIS PHARMACEUTICALS PVT.LTD. · id 22937e6ace1a
+  - NSQ · Metoprolol Succinate Prolonged-release and Amlodipine Tablets IP · batch GT102603 · Aglowmed Ltd. · id 8cefeda950a9
+  - NSQ · Metronidazole Injection IP 0.5% w/v · batch MP260236016 · Vision Parental Pvt. Ltd. · id c888db585c29
+  - NSQ · Metronidazole Tablets IP 400mg · batch MT-25K07 · Martin & Brown Bio Sciences Pvt. Ltd. · id e19109d6f554
+  - NSQ · Metronidazole, Oxytetracycline Hydrochloride & Loperamide Hydrochlorid · batch VLT-26178 · Vashika Laboratories Ltd. · id 355b89848e01
+  - NSQ · Montelukast Sodium & Levocetirizine Dihydrochloride Syrup 30 ml · batch A21669 · Aspen Lifesciences Pvt. Ltd. · id 4b06cd67b0b0
+  - NSQ · Montelukast Tablets IP (10 mg) · batch T6192 · Zest Pharma · id 1fb76853aa6b
+  - NSQ · Motelucast Sodum I.P tablets and Levocetrizine HCl I.P tablets. · batch SPL251634 · Aristo Pharmaceuticals Pvt Ltd. · id eb5289c81a0d
+  - NSQ · Nandrolone Decanoate · batch HLT-ND230 · Hilton Laboratory · id fb0f983e6970
+  - NSQ · Nimesulide & Paracetamol Tablets · batch GBT26061 · Gats Biotech Pvt. Ltd. · id 3c82e29c37f7
+  - NSQ · Nimesulide Dispersible Tablets · batch BPLT-26186 · Bennet Pharmaceuticals Ltd. · id 224368476db6
+  - NSQ · Nimesulide and Paracetamol Tablets · batch NBT-260722 · A.N.D Healthcare Ltd. · id d3f43744692e
+  - NSQ · Ninesulide B.P and Pracetamol I.P Tablets. · batch 24441071 · Alkem Health Science · id 4e124c17b635
+  - NSQ · Ofloxacin & Ornidazole Tablets IP · batch RT2510297 · Shri Ramesth Industry Pvt. Ltd. · id 61fe3c534ef3
+  - NSQ · Ofloxacin and ornidazole Tablets · batch E50058 · Medley Pharmaceuticals Ltd. · id 2766e062abe6
+  - NSQ · Ofloxacin, Metronidazole Benzoate & Simethicone Suspension · batch 2506094 · Saar Biotech Pvt. Ltd. · id 0ad2a4066e4e
+  - NSQ · Olmesartan Medoxomil & Amlodipine Besylate Tablets IP · batch MT260639 · Mascot Health Series Pvt. Ltd. · id 5290150f6e59
+  - … and 106 more
+- 2026-09: 6 new
+  - SPURIOUS · Mounjaro KwikPen 10mg/0.6ml · batch D949702 · Under Investigation · id 3c46215b143f
+  - SPURIOUS · Mounjaro KwikPen 2.5mg/0.6ml · batch D924668 · Under Investigation · id a077a171d5f7
+  - SPURIOUS · Mounjaro KwikPen 5mg/0.6ml · batch D928027 · Under Investigation · id d41b6c18bde5
+  - SPURIOUS · Mounjaro KwikPen 7.5mg/0.6ml · batch D938368 · Under Investigation · id d97a946ab433
+  - SPURIOUS · Mounjaro Kwikpen 12.5 mg/0.6ml · batch D894806 · Under Investigation · id 2884902af81e
+  - SPURIOUS · Mounjaro Kwikpen 15 mg/0.6ml · batch D949932 · Under Investigation · id 97a5273407ea
+
 ## 2026-11-25
 
 - Added: 8 records · Removed/merged: 0 · Latest alert month: 2026-10
