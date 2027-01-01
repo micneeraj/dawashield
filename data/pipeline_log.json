@@ -183,5 +183,14 @@
   "removed": 0,
   "latestMonth": "2026-11",
   "failedFetches": 0
+ },
+ {
+  "at": "2027-01-01T05:04:01+00:00",
+  "status": "unchanged",
+  "records": 4800,
+  "added": 0,
+  "removed": 0,
+  "latestMonth": "2026-11",
+  "failedFetches": 0
  }
 ]
